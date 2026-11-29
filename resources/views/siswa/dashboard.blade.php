@@ -64,7 +64,7 @@
                     @if($hasMultipleEkskul && $ekskul)
                         Menampilkan dashboard untuk ekskul <strong>{{ $ekskul->nama_ekskul }}</strong>. Gunakan tombol switch untuk berpindah dashboard ekskul.
                     @else
-                        Selamat datang kembali di portal ekskul SOUL. Pantau kegiatan, kehadiran, dan pengajuan ekskulmu di sini.
+                        Selamat datang kembali di portal ekskul Reksa. Pantau kegiatan, kehadiran, dan pengajuan ekskulmu di sini.
                     @endif
                 </p>
 

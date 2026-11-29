@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'Dashboard') - SOUL</title>
+    <title>@yield('title', 'Dashboard') - Reksa</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -21,7 +21,7 @@
 <body class="bg-white dark:bg-neutral-950 text-slate-800 dark:text-slate-200 font-sans antialiased flex min-h-screen overflow-x-hidden selection:bg-sky-100 dark:selection:bg-sky-900 selection:text-sky-700 dark:selection:text-sky-300">
 @include('partials.pill-sidebar', [
     'psTitle' => 'Menu Kesiswaan',
-    'psLogoBrand' => 'SOUL',
+    'psLogoBrand' => 'Reksa',
     'psDashboardUrl' => route('kesiswaan.dashboard'),
     'psNotifUrl' => '',
     'psProfileUrl' => route('kesiswaan.profile'),
@@ -43,11 +43,11 @@
 
                 <!-- Logo Mobile -->
                 <div class="flex items-center gap-2 md:hidden shrink-0">
-                    <div class="w-8 h-8 rounded-xl overflow-hidden flex items-center justify-center shadow-md shadow-sky-200 dark:shadow-sky-900">
-                        <img src="{{ asset('images/logo-light-nobg.png') }}" alt="SOUL" class="w-full h-full object-contain ps-logo-img-light">
-                        <img src="{{ asset('images/logo-dark-nobg.png') }}" alt="SOUL" class="w-full h-full object-contain ps-logo-img-dark">
+                    <div class="w-10 h-10 rounded-xl overflow-hidden flex items-center justify-center shadow-md shadow-sky-200 dark:shadow-sky-900">
+                        <img src="{{ asset('images/logo-light-nobg.png') }}" alt="Reksa" class="w-full h-full object-contain ps-logo-img-light">
+                        <img src="{{ asset('images/logo-dark-nobg.png') }}" alt="Reksa" class="w-full h-full object-contain ps-logo-img-dark">
                     </div>
-                    <span class="font-extrabold text-sm tracking-tight text-slate-900 dark:text-white">SOUL</span>
+                    <span class="font-extrabold text-sm tracking-tight text-slate-900 dark:text-white">Reksa</span>
                 </div>
 
                 <!-- Search (Desktop) -->

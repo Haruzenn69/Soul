@@ -217,11 +217,11 @@
                             <td class="py-3.5 px-5">
                                 <div class="flex items-center gap-3">
                                     <div @if ($ekskul->hasSubdivisi()) @click="activeSub = (activeSub === {{ $ekskul->id }} ? null : {{ $ekskul->id }})" title="Klik untuk lihat sub divisi" @endif
-                                         class="w-9 h-9 rounded-xl overflow-hidden shrink-0 {{ $ekskul->status ? 'bg-sky-100' : 'bg-slate-100' }} {{ $ekskul->hasSubdivisi() ? 'cursor-pointer' : '' }}"
-                                         style="width: 36px; height: 36px; max-width: 36px; max-height: 36px; min-width: 36px; min-height: 36px;">
+                                         class="w-8 h-8 rounded-xl overflow-hidden shrink-0 flex items-center justify-center {{ $ekskul->status ? 'bg-sky-100' : 'bg-slate-100' }} {{ $ekskul->hasSubdivisi() ? 'cursor-pointer hover:ring-2 hover:ring-sky-300' : '' }}"
+                                         style="width: 32px; height: 32px; min-width: 32px; min-height: 32px; max-width: 32px; max-height: 32px; overflow: hidden; border-radius: 10px;">
                                         <img src="{{ $ekskul->logo_url }}" alt="Logo {{ $ekskul->nama_ekskul }}"
                                              class="w-full h-full object-cover {{ $ekskul->status ? '' : 'grayscale opacity-70' }}"
-                                             style="width: 100%; height: 100%; max-width: 36px; max-height: 36px; object-fit: cover; display: block;">
+                                             style="width: 32px; height: 32px; min-width: 32px; min-height: 32px; max-width: 32px; max-height: 32px; object-fit: cover; display: block; border-radius: 10px;">
                                     </div>
                                     <div>
                                         <div class="flex items-center gap-2 flex-wrap">
@@ -297,6 +297,7 @@
                             {{-- ACCORDION SUB DIVISI (MUNCUL KETIKA EKSKUL DIKLIK) --}}
                             <tr x-show="activeSub === {{ $ekskul->id }}"
                                 x-cloak
+                                style="display: none;"
                                 x-transition:enter="transition ease-out duration-200"
                                 x-transition:enter-start="opacity-0 -translate-y-2"
                                 x-transition:enter-end="opacity-100 translate-y-0"

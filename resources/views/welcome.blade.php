@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SOUL — Platform Komunitas Sekolah</title>
-    <meta name="description" content="SOUL menyatukan pendaftaran, presensi, dan laporan seluruh Komunitas sekolah dalam satu platform.">
+    <title>Reksa — Platform Komunitas Sekolah</title>
+    <meta name="description" content="Reksa menyatukan pendaftaran, presensi, dan laporan seluruh Komunitas sekolah dalam satu platform.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -21,9 +21,9 @@
     <!-- ===================== HEADER ===================== -->
     <header class="site-header">
         <nav>
-            <a href="/" class="header-logo" aria-label="SOUL">
-                <img src="{{ asset('images/logo-landing-light.png') }}" alt="SOUL" class="header-logo-img header-logo-img--light">
-                <img src="{{ asset('images/logo-landing-dark.png') }}" alt="SOUL" class="header-logo-img header-logo-img--dark">
+            <a href="/" class="header-logo" aria-label="Reksa">
+                <img src="{{ asset('images/logo-landing-light.png') }}" alt="Reksa" class="header-logo-img header-logo-img--light">
+                <img src="{{ asset('images/logo-landing-dark.png') }}" alt="Reksa" class="header-logo-img header-logo-img--dark">
             </a>
 
             <div class="header-actions">
@@ -117,7 +117,7 @@
                     "Membangun generasi muda yang berkarakter, kreatif, dan berdaya saing melalui wadah komunitas yang inklusif, terorganisir, dan bermakna."
                 </p>
                 <p class="vision-quote-desc reveal" style="--reveal-delay: 0.2s;">
-                    SOUL hadir untuk memudahkan siswa menemukan, mengikuti, dan berkembang dalam setiap komunitas di SMKN 11 Bandung.
+                    Reksa hadir untuk memudahkan siswa menemukan, mengikuti, dan berkembang dalam setiap komunitas di SMKN 11 Bandung.
                 </p>
             </div>
         </div>
@@ -402,8 +402,8 @@
             <div class="footer-grid">
                 <!-- Brand Column -->
                 <div class="footer-col footer-col--brand reveal">
-                    <a href="/" class="footer-logo" aria-label="SOUL - Beranda">
-                        <img src="{{ asset('images/logo-landing-dark.png') }}" alt="SOUL" class="footer-logo-img">
+                    <a href="/" class="footer-logo" aria-label="Reksa - Beranda">
+                        <img src="{{ asset('images/logo-landing-dark.png') }}" alt="Reksa" class="footer-logo-img">
                     </a>
                     <p class="footer-brand-desc">
                         Platform terpadu untuk mengelola pendaftaran, presensi, dan laporan seluruh ekstrakurikuler sekolah dalam satu tempat.
@@ -458,7 +458,7 @@
                 <nav class="footer-col reveal" style="--reveal-delay: 0.32s;" aria-label="Tentang">
                     <h3 class="footer-heading">Tentang</h3>
                     <ul class="footer-links">
-                        <li><a href="#" class="footer-link">Tentang SOUL</a></li>
+                        <li><a href="#" class="footer-link">Tentang Reksa</a></li>
                         <li><a href="#" class="footer-link">Visi & Misi</a></li>
                         <li><a href="#" class="footer-link">Tim Pengembang</a></li>
                         <li><a href="#" class="footer-link">Karir</a></li>
@@ -473,7 +473,7 @@
             <!-- Bottom Bar -->
             <div class="footer-bottom">
                 <p class="footer-copyright">
-                    &copy; {{ date('Y') }} SOUL. Hak cipta dilindungi.
+                    &copy; {{ date('Y') }} Reksa. Hak cipta dilindungi.
                 </p>
                 <div class="footer-legal">
                     <a href="#" class="footer-legal-link">Kebijakan Privasi</a>

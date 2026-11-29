@@ -4,7 +4,7 @@
      Icon = SVG asli sidebar sebelumnya (stroke 2).
      Pakai: @include('partials.pill-sidebar', [
         'psTitle'       => 'Menu Ketua',
-        'psLogoBrand'   => 'SOUL',
+        'psLogoBrand'   => 'Reksa',
         'psDashboardUrl'=> route(...),
         'psNotifUrl'    => route(...),
         'psProfileUrl'  => route(...),
@@ -162,15 +162,15 @@
         padding: 2px 0 8px;
     }
     body.ps-collapsed .ps-logo-box {
-        width: 36px;
-        height: 36px;
+        width: 40px;
+        height: 40px;
         border-radius: 12px;
         font-size: 12px;
     }
     body.ps-collapsed .ps-pill { border-radius: 22px; }
     .ps-logo-box {
-        width: 42px;
-        height: 42px;
+        width: 48px;
+        height: 48px;
         flex-shrink: 0;
         border-radius: 16px;
         overflow: hidden;
@@ -186,12 +186,18 @@
         object-fit: contain;
         /* JANGAN taruh display:block di sini — akan override rule show/hide di bawah */
     }
-    /* Light mode: tampilkan logo light, sembunyikan logo dark */
-    .ps-logo-box .ps-logo-img-light { display: block; }
-    .ps-logo-box .ps-logo-img-dark  { display: none;  }
-    /* Dark mode: balik keduanya */
-    html.dark .ps-logo-box .ps-logo-img-light { display: none;  }
-    html.dark .ps-logo-box .ps-logo-img-dark  { display: block; }
+    /* Light mode: tampilkan logo light dengan soft blue shadow di background terang */
+    .ps-logo-box .ps-logo-img-light {
+        display: block;
+        filter: drop-shadow(0 0 2px rgba(2, 132, 199, 0.75))
+                drop-shadow(0 2px 8px rgba(14, 165, 233, 0.5));
+    }
+    .ps-logo-box .ps-logo-img-dark  { display: none; }
+    /* Dark mode: balik keduanya (filter none karena sudah ada white glow di background gelap) */
+    html.dark .ps-logo-box .ps-logo-img-light,
+    html.dark-mode .ps-logo-box .ps-logo-img-light { display: none; }
+    html.dark .ps-logo-box .ps-logo-img-dark,
+    html.dark-mode .ps-logo-box .ps-logo-img-dark  { display: block; filter: none; }
     .ps-logo-txt { text-align: left; min-width: 0; }
     .ps-logo-txt strong { font-size: 13px; font-weight: 800; color: #0f172a; display: block; line-height: 1.2; letter-spacing: .01em; }
     .ps-logo-txt small { font-size: 10px; color: #94a3b8; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
@@ -787,11 +793,11 @@
 
         <a class="ps-logo" href="{{ $psDashboardUrl }}" aria-label="Ke dashboard {{ $psTitle ?? '' }}">
             <span class="ps-logo-box">
-                <img src="{{ asset('images/logo-light-nobg.png') }}" alt="SOUL" class="ps-logo-img-light">
-                <img src="{{ asset('images/logo-dark-nobg.png') }}" alt="SOUL" class="ps-logo-img-dark">
+                <img src="{{ asset('images/logo-light-nobg.png') }}" alt="Reksa" class="ps-logo-img-light">
+                <img src="{{ asset('images/logo-dark-nobg.png') }}" alt="Reksa" class="ps-logo-img-dark">
             </span>
             <span class="ps-logo-txt">
-                <strong>{{ $psLogoBrand ?? 'SOUL' }}</strong>
+                <strong>{{ $psLogoBrand ?? 'Reksa' }}</strong>
                 <small>Panel {{ $psRole }}</small>
             </span>
             <span class="ps-tip">Dashboard</span>
@@ -953,11 +959,11 @@
             <div class="mb-6 mt-1 flex items-center justify-between px-2">
                 <a href="{{ $psDashboardUrl }}" class="flex min-w-0 items-center gap-3">
                     <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl overflow-hidden shadow-lg shadow-sky-200 dark:shadow-sky-900">
-                        <img src="{{ asset('images/logo-light-nobg.png') }}" alt="SOUL" class="w-full h-full object-contain ps-logo-img-light">
-                        <img src="{{ asset('images/logo-dark-nobg.png') }}" alt="SOUL" class="w-full h-full object-contain ps-logo-img-dark">
+                        <img src="{{ asset('images/logo-light-nobg.png') }}" alt="Reksa" class="w-full h-full object-contain ps-logo-img-light">
+                        <img src="{{ asset('images/logo-dark-nobg.png') }}" alt="Reksa" class="w-full h-full object-contain ps-logo-img-dark">
                     </span>
                     <span class="min-w-0">
-                        <strong class="block text-sm font-extrabold leading-none tracking-tight text-slate-900 dark:text-white">{{ $psLogoBrand ?? 'SOUL' }}</strong>
+                        <strong class="block text-sm font-extrabold leading-none tracking-tight text-slate-900 dark:text-white">{{ $psLogoBrand ?? 'Reksa' }}</strong>
                         <small class="text-[10px] font-semibold uppercase tracking-wider text-slate-400">Panel {{ $psRole }}</small>
                     </span>
                 </a>

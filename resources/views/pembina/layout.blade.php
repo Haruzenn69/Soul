@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'Pembina') - SOUL</title>
+    <title>@yield('title', 'Pembina') - Reksa</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -39,7 +39,7 @@
 @endphp
 @include('partials.pill-sidebar', [
     'psTitle' => $__isKesiswaan ? 'Menu Kesiswaan' : 'Menu Pembina',
-    'psLogoBrand' => 'SOUL',
+    'psLogoBrand' => 'Reksa',
     'psDashboardUrl' => $__isKesiswaan ? route('kesiswaan.dashboard') : route('pembina.dashboard'),
     'psNotifUrl' => '',
     'psProfileUrl' => $__isKesiswaan ? route('kesiswaan.profile') : route('pembina.profile'),
@@ -76,7 +76,7 @@
                 <!-- Logo Mobile -->
                 <div class="flex items-center gap-2 md:hidden shrink-0">
                     <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-sky-400 to-blue-500 text-white flex items-center justify-center font-extrabold text-sm shadow-md shadow-sky-300">P</div>
-                    <span class="font-extrabold text-sm tracking-tight text-slate-900 dark:text-white">SOUL</span>
+                    <span class="font-extrabold text-sm tracking-tight text-slate-900 dark:text-white">Reksa</span>
                 </div>
 
                 <!-- Search (Desktop) -->

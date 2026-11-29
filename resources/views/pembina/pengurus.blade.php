@@ -1,5 +1,5 @@
 @extends('pembina.layout')
-@section('title', 'Kelola Pengurus Ekskul - ' . ($ekskul->nama_ekskul ?? 'SOUL'))
+@section('title', 'Kelola Pengurus Ekskul - ' . ($ekskul->nama_ekskul ?? 'Reksa'))
 
 @section('content')
 <div class="space-y-6 animate-fade-up max-w-7xl mx-auto">
