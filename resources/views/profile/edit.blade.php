@@ -74,7 +74,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ $psIsKetua ? 'Profile Ketua - SOUL' : 'Profile Siswa - SOUL' }}</title>
+    <title>{{ $psIsKetua ? 'Profile Ketua - Reksa' : 'Profile Siswa - Reksa' }}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -84,7 +84,7 @@
 </head>
 <body class="bg-gradient-to-br from-sky-50 via-white to-amber-50 dark:from-neutral-950 dark:via-neutral-900 dark:to-neutral-950 text-slate-800 dark:text-slate-200 font-sans antialiased min-h-screen md:flex selection:bg-sky-100 dark:selection:bg-sky-900 selection:text-sky-700 dark:selection:text-sky-300 overflow-x-hidden">@include('partials.pill-sidebar', [
     'psTitle' => $psSidebar['title'],
-    'psLogoBrand' => 'SOUL',
+    'psLogoBrand' => 'Reksa',
     'psDashboardUrl' => $psSidebar['dash'],
     'psNotifUrl' => '',
     'psProfileUrl' => route('profile.edit', array_merge($ekskul ? ['ekskul' => $ekskul->id] : [], ['from' => $psIsKetua ? 'ketua' : 'siswa'])),
@@ -101,11 +101,11 @@
             <div class="flex items-center justify-between mb-8 px-2 mt-1">
                 <div class="flex items-center gap-3">
                     <div class="w-10 h-10 rounded-2xl overflow-hidden flex items-center justify-center shadow-lg shadow-sky-200 dark:shadow-sky-900">
-                        <img src="{{ asset('images/logo-light-nobg.png') }}" alt="SOUL" class="w-full h-full object-contain ps-logo-img-light">
-                        <img src="{{ asset('images/logo-dark-nobg.png') }}" alt="SOUL" class="w-full h-full object-contain ps-logo-img-dark">
+                        <img src="{{ asset('images/logo-light-nobg.png') }}" alt="Reksa" class="w-full h-full object-contain ps-logo-img-light">
+                        <img src="{{ asset('images/logo-dark-nobg.png') }}" alt="Reksa" class="w-full h-full object-contain ps-logo-img-dark">
                     </div>
                     <div>
-                        <h1 class="font-extrabold text-sm tracking-tight text-slate-900 dark:text-white leading-none">SOUL</h1>
+                        <h1 class="font-extrabold text-sm tracking-tight text-slate-900 dark:text-white leading-none">Reksa</h1>
                         <span class="text-[10px] text-slate-400 font-semibold tracking-wider uppercase">Ekskul Manager</span>
                     </div>
                 </div>
@@ -198,11 +198,11 @@
 
                 <!-- Logo Mobile -->
                 <div class="flex items-center gap-2 md:hidden shrink-0">
-                    <div class="w-8 h-8 rounded-xl overflow-hidden flex items-center justify-center shadow-md shadow-sky-200 dark:shadow-sky-900">
-                        <img src="{{ asset('images/logo-light-nobg.png') }}" alt="SOUL" class="w-full h-full object-contain ps-logo-img-light">
-                        <img src="{{ asset('images/logo-dark-nobg.png') }}" alt="SOUL" class="w-full h-full object-contain ps-logo-img-dark">
+                    <div class="w-10 h-10 rounded-xl overflow-hidden flex items-center justify-center shadow-md shadow-sky-200 dark:shadow-sky-900">
+                        <img src="{{ asset('images/logo-light-nobg.png') }}" alt="Reksa" class="w-full h-full object-contain ps-logo-img-light">
+                        <img src="{{ asset('images/logo-dark-nobg.png') }}" alt="Reksa" class="w-full h-full object-contain ps-logo-img-dark">
                     </div>
-                    <span class="font-extrabold text-sm tracking-tight text-slate-900 dark:text-white">SOUL</span>
+                    <span class="font-extrabold text-sm tracking-tight text-slate-900 dark:text-white">Reksa</span>
                 </div>
 
                 <!-- Search (Desktop) -->

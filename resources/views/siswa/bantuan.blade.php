@@ -42,7 +42,7 @@
                         Pusat Bantuan & Panduan Siswa
                     </h1>
                     <p class="text-xs md:text-sm text-white/85 mt-1.5 max-w-2xl leading-relaxed">
-                        Temukan jawaban seputar akun, keanggotaan ekskul, presensi, nilai, dan penggunaan platform SOUL.
+                        Temukan jawaban seputar akun, keanggotaan ekskul, presensi, nilai, dan penggunaan platform Reksa.
                     </p>
                 </div>
             </div>
@@ -111,7 +111,7 @@
                     <i class="fa-solid fa-compass text-sky-600"></i>
                     Direktori Fitur & Kemampuan Siswa
                 </h2>
-                <p class="text-xs text-slate-400 mt-0.5">Panduan lengkap mengenai semua fitur yang dapat kamu akses di platform SOUL</p>
+                <p class="text-xs text-slate-400 mt-0.5">Panduan lengkap mengenai semua fitur yang dapat kamu akses di platform Reksa</p>
             </div>
         </div>
 
@@ -279,7 +279,7 @@
                     </div>
                     <h3 class="text-sm font-extrabold text-slate-900 dark:text-white">Profil Saya</h3>
                     <p class="text-xs text-slate-500 dark:text-slate-400 mt-1.5 leading-relaxed">
-                        Kelola informasi pribadi dan keamanan akun SOUL milikmu.
+                        Kelola informasi pribadi dan keamanan akun Reksa milikmu.
                     </p>
                     <div class="mt-3 space-y-1.5 text-[11px] text-slate-600 dark:text-slate-400">
                         <p class="font-bold text-slate-800 dark:text-slate-200">Yang bisa dilakukan:</p>
@@ -357,7 +357,7 @@
                     <i class="fa-solid fa-circle-question text-sky-600"></i>
                     Pertanyaan yang Sering Diajukan
                 </h2>
-                <p class="text-xs text-slate-400 mt-0.5">Jawaban praktis untuk situasi dan pertanyaan sehari-hari seputar penggunaan SOUL</p>
+                <p class="text-xs text-slate-400 mt-0.5">Jawaban praktis untuk situasi dan pertanyaan sehari-hari seputar penggunaan Reksa</p>
             </div>
         </div>
 
@@ -370,7 +370,7 @@
                         @click="toggleFaq(1)"
                         class="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-slate-50 dark:hover:bg-neutral-700 transition cursor-pointer select-none">
                     <span class="text-xs md:text-sm font-extrabold text-slate-800 dark:text-white">
-                        1. Bagaimana cara login pertama kali ke platform SOUL?
+                        1. Bagaimana cara login pertama kali ke platform Reksa?
                     </span>
                     <i class="fa-solid fa-chevron-down text-slate-400 text-xs transition-transform duration-200"
                        :class="openFaq === 1 ? 'rotate-180 text-sky-600' : ''"></i>
@@ -380,7 +380,7 @@
                         Saat akun kamu baru dibuat oleh staf Kesiswaan, kamu bisa login dengan:
                     </p>
                     <ol class="list-decimal list-inside space-y-1.5 pl-1 text-slate-700 dark:text-slate-300 font-medium">
-                        <li>Buka halaman login SOUL.</li>
+                        <li>Buka halaman login Reksa.</li>
                         <li>Masukkan <strong>Email</strong> atau <strong>NIS</strong> kamu sebagai identitas login.</li>
                         <li>Gunakan password awal: <code class="font-mono bg-slate-100 dark:bg-neutral-700 px-1.5 py-0.5 rounded text-sky-700 dark:text-sky-300 font-bold">password</code>.</li>
                         <li>Setelah login pertama kali, kamu akan diarahkan ke halaman <strong>Onboarding</strong> untuk membuat <strong>username unik</strong> dan <strong>password baru</strong> pilihanmu sendiri.</li>
@@ -408,7 +408,7 @@
                         <li>Staf Kesiswaan akan mereset password kamu ke default: <code class="font-mono bg-slate-100 dark:bg-neutral-700 px-1.5 py-0.5 rounded text-sky-700 dark:text-sky-300 font-bold">password</code>.</li>
                         <li>Login kembali dengan password tersebut, lalu segera ganti password baru di menu <strong>Profil Saya</strong>.</li>
                     </ol>
-                    <p class="text-slate-500 dark:text-slate-400 italic">Catatan: Sistem SOUL tidak memiliki fitur "Lupa Password" mandiri karena keamanan data sekolah, sehingga reset hanya bisa dilakukan oleh Kesiswaan.</p>
+                    <p class="text-slate-500 dark:text-slate-400 italic">Catatan: Sistem Reksa tidak memiliki fitur "Lupa Password" mandiri karena keamanan data sekolah, sehingga reset hanya bisa dilakukan oleh Kesiswaan.</p>
                 </div>
             </div>
 
@@ -516,7 +516,7 @@
                        :class="openFaq === 7 ? 'rotate-180 text-sky-600' : ''"></i>
                 </button>
                 <div x-show="openFaq === 7" x-collapse class="px-5 pb-5 pt-1 text-xs text-slate-600 dark:text-slate-400 border-t border-slate-100 dark:border-neutral-700 space-y-2">
-                    <p>Sistem presensi di SOUL dikelola oleh <strong>Ketua Ekskul</strong> atau <strong>Pengurus</strong> ekskul:</p>
+                    <p>Sistem presensi di Reksa dikelola oleh <strong>Ketua Ekskul</strong> atau <strong>Pengurus</strong> ekskul:</p>
                     <ul class="list-disc list-inside space-y-1.5 pl-1 text-slate-700 dark:text-slate-300">
                         <li>Setiap kali ada kegiatan/latihan ekskul, pengurus membuat sesi presensi dengan materi dan tanggal.</li>
                         <li>Pengurus kemudian mengisi status kehadiran setiap anggota: <strong>Hadir</strong>, <strong>Izin</strong>, <strong>Sakit</strong>, atau <strong>Alpha</strong>.</li>
@@ -632,7 +632,7 @@
                 </button>
                 <div x-show="openFaq === 12" x-collapse class="px-5 pb-5 pt-1 text-xs text-slate-600 dark:text-slate-400 border-t border-slate-100 dark:border-neutral-700 space-y-2">
                     <p>
-                        <strong>Onboarding</strong> adalah proses pengaturan awal akun yang muncul saat kamu pertama kali login ke SOUL. Tujuannya:
+                        <strong>Onboarding</strong> adalah proses pengaturan awal akun yang muncul saat kamu pertama kali login ke Reksa. Tujuannya:
                     </p>
                     <ul class="list-disc list-inside space-y-1 pl-1 text-slate-700 dark:text-slate-300">
                         <li>Membuat <strong>username unik</strong> sebagai identitas personalmu di platform.</li>
@@ -694,13 +694,13 @@
                         @click="toggleFaq(15)"
                         class="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-slate-50 dark:hover:bg-neutral-700 transition cursor-pointer select-none">
                     <span class="text-xs md:text-sm font-extrabold text-slate-800 dark:text-white">
-                        15. Bagaimana cara menggunakan fitur pencarian di SOUL?
+                        15. Bagaimana cara menggunakan fitur pencarian di Reksa?
                     </span>
                     <i class="fa-solid fa-chevron-down text-slate-400 text-xs transition-transform duration-200"
                        :class="openFaq === 15 ? 'rotate-180 text-sky-600' : ''"></i>
                 </button>
                 <div x-show="openFaq === 15" x-collapse class="px-5 pb-5 pt-1 text-xs text-slate-600 dark:text-slate-400 border-t border-slate-100 dark:border-neutral-700 space-y-2">
-                    <p>SOUL memiliki fitur pencarian yang bisa kamu gunakan dari header atas:</p>
+                    <p>Reksa memiliki fitur pencarian yang bisa kamu gunakan dari header atas:</p>
                     <ul class="list-disc list-inside space-y-1.5 pl-1 text-slate-700 dark:text-slate-300">
                         <li>Kolom pencarian di <strong>header</strong> akan mencari ekskul berdasarkan nama, deskripsi, atau pembina.</li>
                         <li>Saat mengetik, akan muncul <strong>saran otomatis (autocomplete)</strong> yang langsung menampilkan hasil relevan.</li>
@@ -744,7 +744,7 @@
                 <span class="px-2.5 py-1 rounded-lg text-[10px] font-extrabold bg-emerald-100 dark:bg-emerald-950/50 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 uppercase">
                     Akun & Ekskul
                 </span>
-                <h4 class="text-xs font-extrabold text-slate-900 dark:text-white pt-1">Mulai Menggunakan SOUL</h4>
+                <h4 class="text-xs font-extrabold text-slate-900 dark:text-white pt-1">Mulai Menggunakan Reksa</h4>
                 <ul class="text-[11px] text-slate-600 dark:text-slate-400 space-y-1.5">
                     <li class="flex items-start gap-1.5"><i class="fa-solid fa-circle-check text-emerald-600 mt-0.5 text-[10px]"></i><span>Masuk menggunakan NIS dan password akun dari Kesiswaan.</span></li>
                     <li class="flex items-start gap-1.5"><i class="fa-solid fa-circle-check text-emerald-600 mt-0.5 text-[10px]"></i><span>Gunakan Katalog untuk melihat informasi seluruh ekskul.</span></li>

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Log In Akun - SOULERS</title>
+    <title>Log In Akun - Reksa</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -372,10 +372,10 @@
 
         <!-- ===================== KOLOM KIRI: INFORMASI ===================== -->
         <aside class="login-left">
-            <div class="login-left-brand">SOUL</div>
+            <div class="login-left-brand">Reksa</div>
 
             <h1 class="login-left-title">Satu Akun, Semua Ekskul</h1>
-            <p class="login-left-desc">Hi Soulers! Sekarang akunmu bisa dipakai untuk seluruh ekstrakurikuler SMKN 11 Bandung. Daftar ekskul, isi presensi, dan pantau laporan hanya dalam satu akun.</p>
+            <p class="login-left-desc">Selamat datang di Reksa! Sekarang akunmu bisa dipakai untuk seluruh ekstrakurikuler SMKN 11 Bandung. Daftar ekskul, isi presensi, dan pantau laporan hanya dalam satu akun.</p>
 
             <div class="platform-list">
                 <div class="platform-item">
@@ -441,7 +441,7 @@
 
             <div class="login-form-wrap">
                 <h1 class="login-title">Log In Akun</h1>
-                <p class="login-subtitle">Hi, Selamat Datang <span class="hashtag">#SOULERS</span></p>
+                <p class="login-subtitle">Hi, Selamat Datang di <span class="hashtag">Reksa</span></p>
 
                 @if ($errors->any())
                     <div class="login-alert">{{ $errors->first() }}</div>

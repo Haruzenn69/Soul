@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ $ekskul->nama_ekskul }} - Detail Ekskul | SOUL</title>
+    <title>{{ $ekskul->nama_ekskul }} - Detail Ekskul | Reksa</title>
     <meta name="description" content="{{ \Illuminate\Support\Str::limit($ekskul->tagline ?: $ekskul->deskripsi, 155) }}">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,12 +48,12 @@
             <a href="{{ route('siswa.landing') }}" class="flex items-center gap-2 group">
                 {{-- Logo light (tampil di light mode) --}}
                 <img src="{{ asset('images/logo-light-nobg.png') }}"
-                     alt="SOUL"
-                     class="h-8 w-auto block dark:hidden group-hover:opacity-80 transition-opacity">
+                     alt="Reksa"
+                     class="h-10 w-auto block dark:hidden group-hover:opacity-80 transition-opacity">
                 {{-- Logo dark (tampil di dark mode) --}}
                 <img src="{{ asset('images/logo-dark-nobg.png') }}"
-                     alt="SOUL"
-                     class="h-8 w-auto hidden dark:block group-hover:opacity-80 transition-opacity">
+                     alt="Reksa"
+                     class="h-10 w-auto hidden dark:block group-hover:opacity-80 transition-opacity">
             </a>
 
             <div class="flex items-center gap-2">
@@ -876,7 +876,7 @@
     {{-- FOOTER --}}
     <footer class="border-t border-sky-100 dark:border-neutral-800 bg-white/60 dark:bg-[#141414] py-6 text-center text-xs text-slate-400 dark:text-neutral-500">
         <div class="mx-auto max-w-6xl px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
-            <p>&copy; {{ date('Y') }} SOUL - Sistem Operasional Unit Layanan Ekstrakurikuler SMKN 11 Bandung</p>
+            <p>&copy; {{ date('Y') }} Reksa - Sistem Pengelolaan Ekstrakurikuler SMKN 11 Bandung</p>
             <div class="flex items-center gap-4 text-slate-500 dark:text-neutral-400">
                 <a href="{{ route('siswa.katalog') }}" class="hover:text-sky-600 dark:hover:text-sky-400 transition">Katalog</a>
                 <a href="{{ route('siswa.landing') }}" class="hover:text-sky-600 dark:hover:text-sky-400 transition">Beranda</a>
