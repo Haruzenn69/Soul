@@ -150,7 +150,8 @@
         display: flex;
         align-items: center;
         gap: 12px;
-        padding: 2px 4px 8px;
+        padding: 2px 4px 8px 0;
+        margin-left: -4px;
         text-decoration: none;
         border-radius: 14px;
         transition: background-color .15s ease;
@@ -160,6 +161,7 @@
     body.ps-collapsed .ps-logo {
         justify-content: center;
         padding: 2px 0 8px;
+        margin-left: 0;
     }
     body.ps-collapsed .ps-logo-box {
         width: 40px;
@@ -956,7 +958,7 @@
             <div class="absolute -bottom-24 -left-16 h-64 w-64 rounded-full bg-slate-100/80 blur-3xl"></div>
         </div>
         <div class="relative flex h-full min-h-0 flex-col overflow-y-auto">
-            <div class="mb-6 mt-1 flex items-center justify-between px-2">
+            <div class="mb-6 mt-1 flex items-center justify-between pl-1 pr-2">
                 <a href="{{ $psDashboardUrl }}" class="flex min-w-0 items-center gap-3">
                     <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl overflow-hidden shadow-lg shadow-sky-200 dark:shadow-sky-900">
                         <img src="{{ asset('images/logo-light-nobg.png') }}" alt="Reksa" class="w-full h-full object-contain ps-logo-img-light">
